@@ -1,4 +1,4 @@
-TERMS OF SERVICE AGREEMENT
+## TERMS OF SERVICE AGREEMENT
 
 This Terms of Service Agreement (the "Agreement") is entered into between Mason Cook ("Bot Owner") and the user ("User") of the Cinnxmn Help Desk Discord bot (the "Bot").
 
